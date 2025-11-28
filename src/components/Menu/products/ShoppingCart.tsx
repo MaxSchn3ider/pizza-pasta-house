@@ -1,5 +1,3 @@
-import Link from "next/link";
-
 export default function ShoppingCart() {
     return (
         <aside className="w-1/4 bg-gray-50 p-4 rounded shadow-sm sticky top-4 h-fit">

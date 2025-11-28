@@ -1,4 +1,4 @@
-import ProductBar from "@/components/Menu/products/ProductBar";
+import ProductOverview from "@/components/Menu/products/ProductOverview";
 import ProductList from "./products/ProductList";
 import ShoppingCart from "./products/ShoppingCart";
 //import {ShoppingCart} from "lucide-react";
@@ -6,7 +6,7 @@ import ShoppingCart from "./products/ShoppingCart";
 export default function MenuSection() {
     return (
         <div className="flex max-w-7xl mx-auto mt-10 px-4 gap-6">
-            <ProductBar/>
+            <ProductOverview/>
             <ProductList/>
             <ShoppingCart/>
         </div>
